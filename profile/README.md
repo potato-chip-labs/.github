@@ -1,3 +1,3 @@
 ## Hackathon video
 
-[Read Script for Video](https://github.com/potato-chip-labs/.github/blob/main/Script%20for%20Video.md) · [Edit the script](https://github.com/potato-chip-labs/.github/edit/main/Script%20for%20Video.md)
+[Read Script for Video](https://github.com/potato-chip-labs/.github/blob/main/video_script.md) · [Edit the script](https://github.com/potato-chip-labs/.github/edit/main/video_script.md)
